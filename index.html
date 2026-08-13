@@ -1,0 +1,3154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kids Health Services | Learner Wellness, Safety & Community Support</title>
+
+    <meta
+        name="description"
+        content="Kids Health Services provides learner wellness coordination, First Aid support, school safety, family support and community outreach services."
+    >
+
+<style>
+
+/* =========================================================
+   RESET & GLOBAL
+========================================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f9fc;
+    color: #243746;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+
+/* =========================================================
+   GLOBAL CONTAINER
+========================================================= */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+/* =========================================================
+   SECTIONS
+========================================================= */
+
+.section {
+    padding: 90px 0;
+}
+
+.section-header {
+    max-width: 760px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-label {
+    color: #1687e8;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    color: #0f4c81;
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.section-description {
+    color: #5f7282;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 48px;
+    padding: 12px 22px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        transform .3s ease,
+        background .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease,
+        color .3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   BLUE PRIMARY BUTTON
+========================================================= */
+
+.btn-primary {
+    background: #1687e8;
+    color: #ffffff;
+    border: 2px solid #1687e8;
+
+    box-shadow:
+        0 8px 25px rgba(22, 135, 232, .22);
+}
+
+.btn-primary:hover {
+    background: #0f73c9;
+    border-color: #0f73c9;
+
+    box-shadow:
+        0 12px 30px rgba(22, 135, 232, .30);
+}
+
+
+/* =========================================================
+   BLUE SECONDARY BUTTON
+========================================================= */
+
+.btn-green {
+    background: #0f4c81;
+    color: #ffffff;
+    border: 2px solid #0f4c81;
+
+    box-shadow:
+        0 8px 25px rgba(15, 76, 129, .22);
+}
+
+.btn-green:hover {
+    background: #0b3c66;
+    border-color: #0b3c66;
+
+    box-shadow:
+        0 12px 30px rgba(15, 76, 129, .30);
+}
+
+
+/* =========================================================
+   OUTLINE BUTTON
+========================================================= */
+
+.btn-outline {
+    background: transparent;
+    color: #1687e8;
+
+    border: 2px solid #1687e8;
+
+    transition:
+        transform .3s ease,
+        background .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease,
+        color .3s ease;
+}
+
+.btn-outline:hover {
+    background: #1687e8;
+    border-color: #1687e8;
+    color: #ffffff;
+
+    box-shadow:
+        0 8px 25px rgba(22, 135, 232, .20);
+}
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(255, 255, 255, .96);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border-bottom: 1px solid #dceaf5;
+
+    box-shadow:
+        0 5px 25px rgba(15, 76, 129, .08);
+}
+
+.nav-container {
+    min-height: 78px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* =========================================================
+   BRAND
+========================================================= */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    transition: opacity .3s ease;
+}
+
+.brand:hover {
+    opacity: .92;
+}
+
+.brand img {
+    width: 58px;
+    height: 58px;
+
+    object-fit: contain;
+    border-radius: 10px;
+
+    transition: transform .3s ease;
+}
+
+.brand:hover img {
+    transform: scale(1.04);
+}
+
+.brand-text h2 {
+    color: #0f4c81;
+
+    font-size: 19px;
+    line-height: 1.1;
+
+    margin: 0;
+}
+
+.brand-text span {
+    display: block;
+
+    color: #1687e8;
+
+    font-size: 9px;
+    font-weight: 800;
+
+    text-transform: uppercase;
+    letter-spacing: .5px;
+
+    margin-top: 3px;
+}
+
+
+/* =========================================================
+   NAV LINKS
+========================================================= */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+
+    gap: 28px;
+
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links a {
+    position: relative;
+
+    color: #40596d;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    padding: 8px 0;
+
+    transition:
+        color .3s ease,
+        opacity .3s ease;
+}
+
+.nav-links a:hover {
+    color: #1687e8;
+}
+
+
+/* =========================================================
+   ANIMATED UNDERLINE
+========================================================= */
+
+.nav-links a:not(.nav-cta)::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 0;
+    height: 2px;
+
+    background: #1687e8;
+
+    border-radius: 5px;
+
+    transition: width .3s ease;
+}
+
+.nav-links a:not(.nav-cta):hover::after {
+    width: 100%;
+}
+
+
+/* =========================================================
+   NAV CTA
+========================================================= */
+
+.nav-cta {
+    background: #1687e8;
+
+    color: #ffffff !important;
+
+    padding: 10px 18px !important;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 6px 18px rgba(22, 135, 232, .22);
+
+    transition:
+        background .3s ease,
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.nav-cta:hover {
+    background: #0f73c9;
+
+    color: #ffffff !important;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 22px rgba(22, 135, 232, .30);
+}
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+.menu-toggle {
+    display: none;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+    color: #1687e8;
+
+    line-height: 1;
+
+    transition:
+        color .3s ease,
+        transform .3s ease;
+}
+
+.menu-toggle:hover {
+    color: #0f4c81;
+    transform: scale(1.05);
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+    min-height: 700px;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(22, 135, 232, .14),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 10% 85%,
+            rgba(22, 135, 232, .08),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #f5f9fc,
+            #eaf4fb,
+            #dceefa
+        );
+
+    color: #243746;
+}
+
+
+/* =========================================================
+   DECORATIVE CIRCLE
+========================================================= */
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(22, 135, 232, .15);
+
+    background: rgba(22, 135, 232, .04);
+
+    right: -150px;
+    top: -150px;
+}
+
+
+/* =========================================================
+   DECORATIVE CIRCLE
+========================================================= */
+
+.hero::after {
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(22, 135, 232, .12);
+
+    background: rgba(22, 135, 232, .03);
+
+    left: -120px;
+    bottom: -100px;
+}
+
+
+/* =========================================================
+   HERO CONTENT
+========================================================= */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 850px;
+}
+
+.hero-logo {
+    width: 105px;
+    height: 105px;
+
+    object-fit: contain;
+
+    background: #ffffff;
+
+    padding: 8px;
+
+    border-radius: 18px;
+
+    margin-bottom: 28px;
+
+    box-shadow:
+        0 15px 40px rgba(15, 76, 129, .16);
+}
+
+
+/* =========================================================
+   HERO LABEL
+========================================================= */
+
+.hero-label {
+    font-size: 14px;
+    font-weight: 800;
+
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+    color: #1687e8;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================================
+   HERO TITLE
+========================================================= */
+
+.hero h1 {
+    color: #0f4c81;
+
+    font-size: clamp(42px, 6vw, 72px);
+
+    line-height: 1.05;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #1687e8;
+}
+
+
+/* =========================================================
+   HERO DESCRIPTION
+========================================================= */
+
+.hero-description {
+    max-width: 720px;
+
+    font-size: 19px;
+
+    line-height: 1.7;
+
+    color: #526b7d;
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================================================
+   HERO BUTTONS
+========================================================= */
+
+.hero-buttons {
+    display: flex;
+
+    gap: 14px;
+
+    flex-wrap: wrap;
+}
+
+
+/* =========================================================
+   STATS
+========================================================= */
+
+.stats {
+    margin-top: -55px;
+
+    position: relative;
+
+    z-index: 10;
+}
+
+.stats-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    background: #ffffff;
+
+    border-radius: 15px;
+
+    border: 1px solid #dceaf5;
+
+    box-shadow:
+        0 20px 50px rgba(15, 76, 129, .12);
+
+    overflow: hidden;
+}
+
+.stat {
+    padding: 28px;
+
+    text-align: center;
+
+    border-right: 1px solid #dceaf5;
+}
+
+.stat:last-child {
+    border-right: none;
+}
+
+
+/* =========================================================
+   STAT ICON
+========================================================= */
+
+.stat-icon {
+    font-size: 28px;
+
+    margin-bottom: 8px;
+
+    color: #1687e8;
+}
+
+
+/* =========================================================
+   STAT TITLE
+========================================================= */
+
+.stat h3 {
+    color: #0f4c81;
+
+    font-size: 17px;
+
+    margin-bottom: 4px;
+}
+
+
+/* =========================================================
+   STAT DESCRIPTION
+========================================================= */
+
+.stat p {
+    color: #6a7f90;
+
+    font-size: 12px;
+}
+/* =========================================================
+   ABOUT
+========================================================= */
+
+.about {
+    background: #ffffff;
+}
+
+.about-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 60px;
+
+    align-items: center;
+}
+
+
+/* =========================================================
+   ABOUT IMAGE
+========================================================= */
+
+.about-image {
+    min-height: 470px;
+
+    border-radius: 20px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(22, 135, 232, .12),
+            transparent 60%
+        ),
+        linear-gradient(
+            135deg,
+            #eaf5fc,
+            #dceefa
+        );
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 45px;
+
+    border: 1px solid #cfe4f2;
+
+    box-shadow:
+        0 20px 50px rgba(15, 76, 129, .10);
+}
+
+.about-image img {
+    width: 190px;
+    height: 190px;
+
+    object-fit: contain;
+
+    background: #ffffff;
+
+    border-radius: 25px;
+
+    padding: 15px;
+
+    box-shadow:
+        0 15px 35px rgba(15, 76, 129, .15);
+}
+
+
+/* =========================================================
+   ABOUT CONTENT
+========================================================= */
+
+.about-content h2 {
+    color: #0f4c81;
+
+    font-size: 40px;
+
+    line-height: 1.15;
+
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #5f7282;
+
+    margin-bottom: 17px;
+}
+
+
+/* =========================================================
+   CHECK LIST
+========================================================= */
+
+.check-list {
+    list-style: none;
+
+    margin-top: 25px;
+}
+
+.check-list li {
+    color: #40596d;
+
+    margin-bottom: 12px;
+}
+
+.check-list li::before {
+    content: "✓";
+
+    color: #1687e8;
+
+    font-weight: 900;
+
+    margin-right: 10px;
+}
+
+
+/* =========================================================
+   SERVICES
+========================================================= */
+
+.services-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+.service-card {
+    padding: 32px;
+
+    border: 1px solid #dceaf5;
+
+    border-radius: 14px;
+
+    background: #ffffff;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 18px 45px rgba(15, 76, 129, .12);
+
+    border-color: #1687e8;
+}
+
+
+/* =========================================================
+   SERVICE ICON
+========================================================= */
+
+.service-icon {
+    width: 58px;
+    height: 58px;
+
+    border-radius: 12px;
+
+    background: rgba(22, 135, 232, .10);
+
+    color: #1687e8;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 25px;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   SERVICE CONTENT
+========================================================= */
+
+.service-card h3 {
+    color: #0f4c81;
+
+    font-size: 21px;
+
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #5f7282;
+
+    margin-bottom: 18px;
+}
+
+.service-card ul {
+    list-style: none;
+}
+
+.service-card li {
+    font-size: 14px;
+
+    color: #62788a;
+
+    margin-bottom: 8px;
+}
+
+.service-card li::before {
+    content: "•";
+
+    color: #1687e8;
+
+    font-weight: bold;
+
+    margin-right: 9px;
+}
+/* =========================================================
+   WHY US
+========================================================= */
+
+.why-us {
+    background: #f5f9fc;
+}
+
+.benefits-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.benefit-card {
+    background: #ffffff;
+
+    padding: 30px 22px;
+
+    border-radius: 13px;
+
+    border: 1px solid #dceaf5;
+
+    text-align: center;
+
+    transition:
+        transform .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #1687e8;
+
+    box-shadow:
+        0 15px 35px rgba(15, 76, 129, .10);
+}
+
+.benefit-card .icon {
+    font-size: 32px;
+
+    margin-bottom: 15px;
+
+    color: #1687e8;
+}
+
+.benefit-card h3 {
+    color: #0f4c81;
+
+    font-size: 17px;
+
+    margin-bottom: 9px;
+}
+
+.benefit-card p {
+    color: #62788a;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   PARTNERSHIP
+========================================================= */
+
+.partnership {
+    background:
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(22, 135, 232, .12),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #eaf5fc,
+            #dceefa
+        );
+
+    color: #243746;
+
+    border-top: 1px solid #cfe4f2;
+    border-bottom: 1px solid #cfe4f2;
+}
+
+.partnership-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 60px;
+
+    align-items: center;
+}
+
+.partnership h2 {
+    color: #0f4c81;
+
+    font-size: 42px;
+
+    line-height: 1.15;
+
+    margin-bottom: 20px;
+}
+
+.partnership p {
+    color: #5f7282;
+
+    margin-bottom: 25px;
+}
+
+.partnership-list {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 15px;
+
+    list-style: none;
+}
+
+.partnership-list li {
+    background: rgba(255, 255, 255, .75);
+
+    border: 1px solid #cfe4f2;
+
+    color: #40596d;
+
+    padding: 14px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    box-shadow:
+        0 5px 15px rgba(15, 76, 129, .05);
+}
+
+.partnership-list li::before {
+    content: "✓";
+
+    color: #1687e8;
+
+    font-weight: bold;
+
+    margin-right: 8px;
+}
+
+
+/* =========================================================
+   PROCESS
+========================================================= */
+
+.process-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.process-card {
+    text-align: center;
+
+    padding: 35px 25px;
+
+    background: #ffffff;
+
+    border: 1px solid #dceaf5;
+
+    border-radius: 14px;
+
+    transition:
+        transform .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+.process-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #1687e8;
+
+    box-shadow:
+        0 15px 35px rgba(15, 76, 129, .10);
+}
+
+.process-number {
+    width: 55px;
+    height: 55px;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+
+    background: rgba(22, 135, 232, .10);
+
+    color: #1687e8;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+
+    font-weight: 800;
+}
+
+.process-card h3 {
+    color: #0f4c81;
+
+    margin-bottom: 9px;
+}
+
+.process-card p {
+    color: #62788a;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact {
+    background: #f5f9fc;
+}
+
+.contact-grid {
+    display: grid;
+
+    grid-template-columns: .9fr 1.1fr;
+
+    gap: 45px;
+}
+
+
+/* =========================================================
+   CONTACT INFORMATION
+========================================================= */
+
+.contact-info {
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(22, 135, 232, .12),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #eaf5fc,
+            #dceefa
+        );
+
+    color: #243746;
+
+    padding: 40px;
+
+    border-radius: 16px;
+
+    border: 1px solid #cfe4f2;
+
+    box-shadow:
+        0 15px 40px rgba(15, 76, 129, .08);
+}
+
+.contact-info h2 {
+    color: #0f4c81;
+
+    font-size: 32px;
+
+    margin-bottom: 15px;
+}
+
+.contact-info > p {
+    color: #5f7282;
+
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    display: flex;
+
+    gap: 14px;
+
+    margin-bottom: 23px;
+}
+
+.contact-item-icon {
+    font-size: 22px;
+
+    min-width: 28px;
+
+    color: #1687e8;
+}
+
+.contact-item h4 {
+    font-size: 13px;
+
+    color: #1687e8;
+
+    opacity: .95;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 3px;
+}
+
+.contact-item p {
+    font-size: 15px;
+
+    color: #40596d;
+}
+
+
+/* =========================================================
+   CONTACT FORM
+========================================================= */
+
+.contact-form {
+    background: #ffffff;
+
+    padding: 40px;
+
+    border-radius: 16px;
+
+    border: 1px solid #dceaf5;
+
+    box-shadow:
+        0 15px 40px rgba(15, 76, 129, .10);
+}
+
+.contact-form h2 {
+    color: #0f4c81;
+
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    color: #40596d;
+
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+
+    background: #f8fbfd;
+
+    color: #243746;
+
+    border: 1px solid #cfe0eb;
+
+    border-radius: 7px;
+
+    padding: 13px;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease,
+        background .2s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #8799a6;
+}
+
+.form-group textarea {
+    min-height: 130px;
+
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    background: #ffffff;
+
+    border-color: #1687e8;
+
+    box-shadow:
+        0 0 0 3px rgba(22, 135, 232, .12);
+}
+
+.form-group select option {
+    background: #ffffff;
+
+    color: #243746;
+}
+
+.form-row {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 15px;
+}
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    background: #050d14;
+    color: #ffffff;
+    padding: 60px 0 25px;
+    border-top: 1px solid #1d384d;
+}
+
+
+/* =========================================================
+   FOOTER GRID
+========================================================= */
+
+.footer-grid {
+
+    display: grid;
+
+    /* 4 FOOTER COLUMNS */
+    grid-template-columns:
+        1.5fr
+        1fr
+        1.2fr
+        1.5fr;
+
+    gap: 45px;
+
+    padding-bottom: 40px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   FOOTER COLUMN
+========================================================= */
+
+.footer-column {
+    min-width: 0;
+}
+
+
+/* =========================================================
+   FOOTER BRAND
+========================================================= */
+
+.footer-brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 18px;
+}
+
+
+.footer-brand img {
+
+    width: 55px;
+    height: 55px;
+
+    object-fit: contain;
+
+    background: #ffffff;
+
+    padding: 5px;
+
+    border-radius: 10px;
+}
+
+
+.footer-brand h3 {
+
+    color: #ffffff;
+
+    font-size: 20px;
+
+    line-height: 1.2;
+
+    margin: 0;
+}
+
+
+.footer-brand span {
+
+    display: block;
+
+    color: #35c76f;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: .5px;
+
+    margin-top: 4px;
+}
+
+
+.footer-description {
+
+    color: #91a2ad;
+
+    max-width: 320px;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+
+/* =========================================================
+   FOOTER HEADINGS
+========================================================= */
+
+footer h4 {
+
+    color: #35c76f;
+
+    font-size: 15px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+    margin: 0 0 18px;
+}
+
+
+/* =========================================================
+   FOOTER LINKS
+========================================================= */
+
+.footer-links {
+
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0;
+}
+
+
+.footer-links li {
+
+    color: #91a2ad;
+
+    font-size: 14px;
+
+    margin-bottom: 10px;
+
+    line-height: 1.5;
+}
+
+
+.footer-links a {
+
+    color: #91a2ad;
+
+    text-decoration: none;
+
+    transition:
+        color .3s ease,
+        padding-left .3s ease;
+}
+
+
+.footer-links a:hover {
+
+    color: #35c76f;
+
+    padding-left: 4px;
+}
+
+
+/* =========================================================
+   LEADERSHIP
+========================================================= */
+
+.footer-leadership {
+
+    background: rgba(255,255,255,.035);
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    border-radius: 12px;
+
+    padding: 22px;
+
+    align-self: start;
+}
+
+
+.director-card {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 14px;
+
+    margin: 0;
+}
+
+
+.director-icon {
+
+    width: 38px;
+    height: 38px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(53,199,111,.10);
+
+    border: 1px solid rgba(53,199,111,.20);
+
+    border-radius: 8px;
+
+    font-size: 18px;
+}
+
+
+.director-info {
+
+    flex: 1;
+
+    min-width: 0;
+}
+
+
+.director-card h3 {
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    line-height: 1.35;
+
+    margin: 0 0 5px;
+}
+
+
+.director-title {
+
+    color: #35c76f;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: .7px;
+
+    margin: 0 0 10px;
+}
+
+
+.director-contact {
+
+    margin: 6px 0;
+
+    font-size: 12px;
+
+    color: #aebbc5;
+
+    line-height: 1.5;
+}
+
+
+.director-contact a {
+
+    color: #aebbc5;
+
+    text-decoration: none;
+
+    transition: color .25s ease;
+}
+
+
+.director-contact a:hover {
+
+    color: #35c76f;
+}
+
+
+.director-description {
+
+    color: #9fafba;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    margin: 0;
+}
+
+
+/* =========================================================
+   LEADERSHIP DIVIDER
+========================================================= */
+
+.leadership-divider {
+
+    height: 1px;
+
+    background: rgba(255,255,255,.08);
+
+    margin: 20px 0;
+}
+
+
+/* =========================================================
+   FOOTER BOTTOM
+========================================================= */
+
+.footer-bottom {
+
+    border-top: 1px solid #1d384d;
+
+    padding-top: 20px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    color: #718391;
+
+    font-size: 12px;
+}
+
+/* =========================================================
+   FLOATING WHATSAPP BUTTON
+========================================================= */
+
+a.whatsapp-float {
+    position: fixed !important;
+
+    right: 25px !important;
+    bottom: 25px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+
+    padding: 14px 20px !important;
+
+    background: #25D366 !important;
+    color: #ffffff !important;
+
+    border-radius: 50px !important;
+
+    text-decoration: none !important;
+
+    font-size: 15px !important;
+    font-weight: 600 !important;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25) !important;
+
+    z-index: 999999 !important;
+
+    cursor: pointer !important;
+
+    transition: all 0.3s ease !important;
+}
+
+
+/* Hover */
+
+a.whatsapp-float:hover {
+    transform: translateY(-4px) !important;
+    color: #ffffff !important;
+
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.30) !important;
+}
+
+
+/* Icon */
+
+.whatsapp-icon {
+    font-size: 22px;
+    line-height: 1;
+}
+
+
+/* Text */
+
+.whatsapp-text {
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    a.whatsapp-float {
+        right: 18px !important;
+        bottom: 18px !important;
+
+        width: 58px !important;
+        height: 58px !important;
+
+        padding: 0 !important;
+
+        border-radius: 50% !important;
+    }
+
+    .whatsapp-text {
+        display: none !important;
+    }
+
+    .whatsapp-icon {
+        font-size: 25px;
+    }
+}
+
+</style>
+
+    
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
+
+<nav class="navbar">
+
+    <div class="container nav-container">
+
+        <a href="#home" class="brand">
+
+            <img
+                src="IMG-20260812-WA0010.jpg"
+                alt="Kids Health Services Logo"
+            >
+
+            <div class="brand-text">
+
+                <h2>Kids Health Services</h2>
+
+                <span>
+                    Clinical Coordination & Student Support
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <div
+            class="menu-toggle"
+            onclick="toggleMenu()"
+        >
+            ☰
+        </div>
+
+
+        <ul class="nav-links" id="navLinks">
+
+            <li>
+                <a href="#home">Home</a>
+            </li>
+
+            <li>
+                <a href="#about">About</a>
+            </li>
+
+            <li>
+                <a href="#services">Services</a>
+            </li>
+
+            <li>
+                <a href="#partnership">Partnership</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+
+            <li>
+                <a
+                    href="#contact"
+                    class="nav-cta"
+                >
+                    Get in Touch
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+</nav>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero" id="home">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <img
+                src="IMG-20260812-WA0010.jpg"
+                alt="Kids Health Services"
+                class="hero-logo"
+            >
+
+            <div class="hero-label">
+                Supporting Children. Supporting Schools.
+            </div>
+
+            <h1>
+                Healthier Learners.
+                <br>
+                <span>Stronger Schools.</span>
+            </h1>
+
+            <p class="hero-description">
+
+                Kids Health Services provides professional learner wellness,
+                First Aid, school safety, family support and community
+                coordination services designed to help schools create safer,
+                healthier and more supportive environments.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#services"
+                    class="btn btn-green"
+                >
+                    Explore Our Services
+                </a>
+
+                <a
+                    href="#contact"
+                    class="btn btn-outline"
+                >
+                    Talk to Us
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     STATS
+===================================================== -->
+
+<section class="stats">
+
+    <div class="container">
+
+        <div class="stats-grid">
+
+            <div class="stat">
+
+                <div class="stat-icon">❤️</div>
+
+                <h3>
+                    Learner Wellness
+                </h3>
+
+                <p>
+                    Supporting learner well-being
+                </p>
+
+            </div>
+
+
+            <div class="stat">
+
+                <div class="stat-icon">🩺</div>
+
+                <h3>
+                    First Aid
+                </h3>
+
+                <p>
+                    Emergency and event support
+                </p>
+
+            </div>
+
+
+            <div class="stat">
+
+                <div class="stat-icon">🛡️</div>
+
+                <h3>
+                    School Safety
+                </h3>
+
+                <p>
+                    Practical safety coordination
+                </p>
+
+            </div>
+
+
+            <div class="stat">
+
+                <div class="stat-icon">🤝</div>
+
+                <h3>
+                    Community
+                </h3>
+
+                <p>
+                    Family and community connections
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ABOUT
+===================================================== -->
+
+<section
+    class="section about"
+    id="about"
+>
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div class="about-image">
+
+                <img
+                    src="IMG-20260812-WA0010.jpg"
+                    alt="Kids Health Services Logo"
+                >
+
+            </div>
+
+
+            <div class="about-content">
+
+                <div class="section-label">
+                    About Kids Health Services
+                </div>
+
+                <h2>
+                    Supporting the Whole Child
+                </h2>
+
+                <p>
+
+                    At Kids Health Services, we believe that academic success
+                    is closely connected to learner health, physical safety,
+                    emotional well-being and a supportive school environment.
+
+                </p>
+
+                <p>
+
+                    Schools are often required to respond to learner health
+                    concerns, emergencies, psychosocial challenges and family
+                    support needs while continuing to focus on education.
+
+                </p>
+
+                <p>
+
+                    Our role is to provide an additional layer of coordinated
+                    support that works alongside school leadership and existing
+                    support systems.
+
+                </p>
+
+
+                <ul class="check-list">
+
+                    <li>
+                        Learner-centred support
+                    </li>
+
+                    <li>
+                        Professional school collaboration
+                    </li>
+
+                    <li>
+                        Safety and First Aid assistance
+                    </li>
+
+                    <li>
+                        Family and community coordination
+                    </li>
+
+                    <li>
+                        Health and wellness awareness
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SERVICES
+===================================================== -->
+
+<section
+    class="section"
+    id="services"
+>
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <div class="section-label">
+                What We Do
+            </div>
+
+            <h2 class="section-title">
+                Our Services
+            </h2>
+
+            <p class="section-description">
+
+                Practical support services designed to complement school
+                systems and help create safer, healthier and more supportive
+                learning environments.
+
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+
+            <!-- SERVICE 1 -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    ❤️
+                </div>
+
+                <h3>
+                    Learner Health, Wellness & Support
+                </h3>
+
+                <p>
+                   Helping schools coordinate learner wellness, psychosocial support and appropriate referrals in a structured and compassionate manner.
+                </p>
+
+                <ul>
+
+                    <li>
+                        Learner wellness assessments
+                    </li>
+
+                    <li>
+                        Psychosocial support coordination
+                    </li>
+
+                    <li>
+                        Individual support planning
+                    </li>
+
+                    <li>
+                        School leadership collaboration
+                    </li>
+
+                    <li>
+                        Referral and follow-up coordination
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- SERVICE 2 -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    🩺
+                </div>
+
+                <h3>
+                    Event Safety & First Aid
+                </h3>
+
+                <p>
+                    Additional support for school activities where safety and
+                    emergency preparedness are important.
+                </p>
+
+                <ul>
+
+                    <li>
+                        Sports event First Aid support
+                    </li>
+
+                    <li>
+                        Excursion support
+                    </li>
+
+                    <li>
+                        Basic emergency response support
+                    </li>
+
+                    <li>
+                        Safety risk identification
+                    </li>
+
+                    <li>
+                        Emergency preparedness guidance
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- SERVICE 3 -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    🤝
+                </div>
+
+                <h3>
+                    Learner Welfare & Outreach
+                </h3>
+
+                <p>
+                    Supporting schools and families when additional welfare
+                    coordination is required.
+                </p>
+
+                <ul>
+
+                    <li>
+                        Learner welfare support
+                    </li>
+
+                    <li>
+                        Family follow-up coordination
+                    </li>
+
+                    <li>
+                        Hospital recovery follow-up where appropriate
+                    </li>
+
+                    <li>
+                        Community organisation coordination
+                    </li>
+
+                    <li>
+                        NGO and municipal resource connections
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- SERVICE 4 -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    📚
+                </div>
+
+                <h3>
+                    Health Campaigns & Guidance
+                </h3>
+
+                <p>
+                    Educational initiatives designed to promote health,
+                    safety, hygiene and learner well-being.
+                </p>
+
+                <ul>
+
+                    <li>
+                        Health awareness workshops
+                    </li>
+
+                    <li>
+                        Safety awareness programmes
+                    </li>
+
+                    <li>
+                        Mental health and wellness awareness
+                    </li>
+
+                    <li>
+                        Parent information sessions
+                    </li>
+
+                    <li>
+                        School-wide campaigns
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     WHY US
+===================================================== -->
+
+<section
+    class="section why-us"
+>
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <div class="section-label">
+                Why Work With Us
+            </div>
+
+            <h2 class="section-title">
+                Support That Complements Your School
+            </h2>
+
+            <p class="section-description">
+
+                We work alongside school leadership and existing systems
+                rather than replacing them.
+
+            </p>
+
+        </div>
+
+
+        <div class="benefits-grid">
+
+
+            <div class="benefit-card">
+
+                <div class="icon">
+                    👧
+                </div>
+
+                <h3>
+                    Learner Support
+                </h3>
+
+                <p>
+                    Structured support for learner wellness and identified
+                    welfare needs.
+                </p>
+
+            </div>
+
+
+            <div class="benefit-card">
+
+                <div class="icon">
+                    🛡️
+                </div>
+
+                <h3>
+                    School Safety
+                </h3>
+
+                <p>
+                    Additional First Aid, safety awareness and emergency
+                    preparedness support.
+                </p>
+
+            </div>
+
+
+            <div class="benefit-card">
+
+                <div class="icon">
+                    👨‍👩‍👧
+                </div>
+
+                <h3>
+                    Family Communication
+                </h3>
+
+                <p>
+                    Helping coordinate communication and connections with
+                    appropriate resources.
+                </p>
+
+            </div>
+
+
+            <div class="benefit-card">
+
+                <div class="icon">
+                    👩‍🏫
+                </div>
+
+                <h3>
+                    Staff Support
+                </h3>
+
+                <p>
+                    Helping reduce pressure on teachers and administrative
+                    teams.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PARTNERSHIP
+===================================================== -->
+
+<section
+    class="section partnership"
+    id="partnership"
+>
+
+    <div class="container">
+
+        <div class="partnership-grid">
+
+            <div>
+
+                <div class="section-label">
+                    Partnership Model
+                </div>
+
+                <h2>
+                    Flexible Support Built Around Your School
+                </h2>
+
+                <p>
+
+                    Every school has different learners, schedules,
+                    activities and support requirements. Our services can
+                    therefore be adapted to suit the school's priorities and
+                    available resources.
+
+                </p>
+
+                <a
+                    href="#contact"
+                    class="btn btn-green"
+                >
+                    Discuss a Partnership
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <ul class="partnership-list">
+
+                    <li>
+                        Scheduled school visits
+                    </li>
+
+                    <li>
+                        Learner wellness coordination
+                    </li>
+
+                    <li>
+                        Sports support
+                    </li>
+
+                    <li>
+                        Excursion support
+                    </li>
+
+                    <li>
+                        Health awareness activities
+                    </li>
+
+                    <li>
+                        Parent engagement
+                    </li>
+
+                    <li>
+                        Emergency coordination
+                    </li>
+
+                    <li>
+                        Follow-up support
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PROCESS
+===================================================== -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <div class="section-label">
+                Getting Started
+            </div>
+
+            <h2 class="section-title">
+                How It Works
+            </h2>
+
+            <p class="section-description">
+
+                Starting a partnership with Kids Health Services is simple.
+
+            </p>
+
+        </div>
+
+
+        <div class="process-grid">
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    01
+                </div>
+
+                <h3>
+                    Introductory Meeting
+                </h3>
+
+                <p>
+                    We discuss your school's current challenges, priorities
+                    and support requirements.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    02
+                </div>
+
+                <h3>
+                    Needs Assessment
+                </h3>
+
+                <p>
+                    We identify appropriate services and determine the level
+                    of support required.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    03
+                </div>
+
+                <h3>
+                    Partnership Proposal
+                </h3>
+
+                <p>
+                    We develop a customised service arrangement and
+                    quotation for the school.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section
+    class="section contact"
+    id="contact"
+>
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <div class="section-label">
+                Contact Us
+            </div>
+
+            <h2 class="section-title">
+                Let's Start the Conversation
+            </h2>
+
+            <p class="section-description">
+
+                We welcome the opportunity to discuss how Kids Health Services
+                can support your learners, families, staff and school
+                leadership.
+
+            </p>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+
+            <div class="contact-info">
+
+                <h2>
+                    Get In Touch
+                </h2>
+
+                <p>
+                    Contact us to arrange an introductory discussion or request
+                    more information about our services.
+                </p>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-item-icon">
+                        👩‍⚕️
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            Clinical Coordinator
+                        </h4>
+
+                        <p>
+                            Maryjane Sthembile Dlamini
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-item-icon">
+                        📞
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            Phone
+                        </h4>
+
+                        <p>
+                            079 474 4972
+                        </p>
+
+                        <p>
+                            066 284 4978
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-item-icon">
+                        ✉️
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            Email
+                        </h4>
+
+                        <p>
+                            kidshealthservices1@gmail.com
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-item-icon">
+                        📍
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            Location
+                        </h4>
+
+                        <p>
+                            Pretoria Gardens, 0082
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="contact-form">
+
+                <h2>
+                    Get in Touch
+                </h2>
+
+                <form
+                    action="mailto:kidshealthservices1@gmail.com"
+                    method="post"
+                    enctype="text/plain"
+                >
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label>
+                                Your Name
+                            </label>
+
+                            <input
+                                type="text"
+                                name="Name"
+                                placeholder="Enter your name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>
+                                Contact Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                name="Phone"
+                                placeholder="Your phone number"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            name="Email"
+                            placeholder="your@email.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            School / Organisation
+                        </label>
+
+                        <input
+                            type="text"
+                            name="Organisation"
+                            placeholder="School or organisation name"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Service Required
+                        </label>
+
+                        <select name="Service">
+
+                            <option value="">
+                                Select a service
+                            </option>
+
+                            <option>
+                                Learner Wellness Coordination
+                            </option>
+
+                            <option>
+                                First Aid & Event Safety
+                            </option>
+
+                            <option>
+                                Learner Welfare & Outreach
+                            </option>
+
+                            <option>
+                                Health Campaigns
+                            </option>
+
+                            <option>
+                                School Partnership
+                            </option>
+
+                            <option>
+                                General Enquiry
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Message
+                        </label>
+
+                        <textarea
+                            name="Message"
+                            placeholder="Tell us how we can assist..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary"
+                    >
+                        Send Enquiry
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <div class="container">
+
+        <!-- FOOTER GRID -->
+        <div class="footer-grid">
+
+            <!-- =================================================
+                 BRAND
+            ================================================== -->
+
+            <div class="footer-column footer-brand-column">
+
+                <div class="footer-brand">
+
+                    <img
+                        src="IMG-20260812-WA0010.jpg"
+                        alt="Kids Health Services Logo"
+                    >
+
+                    <div>
+                        <h3>
+                            Kids Health Services
+                        </h3>
+
+                        <span>
+                            Clinical Coordination & Student Support
+                        </span>
+                    </div>
+
+                </div>
+
+                <p class="footer-description">
+                    Bridging education, healthcare and community support
+                    for every child.
+                </p>
+
+            </div>
+
+
+            <!-- =================================================
+                 QUICK LINKS
+            ================================================== -->
+
+            <div class="footer-column">
+
+                <h4>Quick Links</h4>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="#home">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="#about">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="#services">Services</a>
+                    </li>
+
+                    <li>
+                        <a href="#partnership">Partnership</a>
+                    </li>
+
+                    <li>
+                        <a href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- =================================================
+                 CONTACT
+            ================================================== -->
+
+            <div class="footer-column">
+
+                <h4>Contact</h4>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="tel:0794744972">
+                            📞 079 474 4972
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="tel:0662844978">
+                            📞 066 284 4978
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="mailto:kidshealthservices1@gmail.com">
+                            ✉ kidshealthservices1@gmail.com
+                        </a>
+                    </li>
+
+                    <li>
+                        <span>
+                            📍 Pretoria Gardens, 0082
+                        </span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- =================================================
+                 LEADERSHIP
+            ================================================== -->
+
+            <div class="footer-column footer-leadership">
+
+                <h4>Leadership</h4>
+
+
+                <!-- DIRECTOR -->
+
+                <div class="director-card">
+
+                    <div class="director-icon">
+                        👩‍⚕️
+                    </div>
+
+                    <div class="director-info">
+
+                        <h3>
+                            Mr K Komape
+                        </h3>
+
+                        <p class="director-title">
+                            Director
+                        </p>
+
+                        <p class="director-contact">
+                            📞
+                            <a href="tel:0820980590">
+                                0820980590
+                            </a>
+                        </p>
+
+                        <p class="director-contact">
+                            ✉
+                            <a href="mailto:kidshealthservices1@gmail.com">
+                                kkomape28@gmail.com
+                            </a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DIVIDER -->
+
+                <div class="leadership-divider"></div>
+
+
+                <!-- CEO -->
+
+                <div class="director-card">
+
+                    <div class="director-icon">
+                        👩‍💼
+                    </div>
+
+                    <div class="director-info">
+
+                        <h3>
+                            Maryjane Sthembile Dlamini
+                        </h3>
+
+                        <p class="director-title">
+                            CEO & Clinical Coordinator
+
+                        </p>
+
+                        <p class="director-contact">
+                            📞
+                            <a href="tel:0794744972">
+                                079 474 4972
+                            </a>
+                        </p>
+
+                        <p class="director-contact">
+                            ✉
+                            <a href="mailto:kidshealthservices1@gmail.com">
+                                kidshealthservices1@gmail.com
+                            </a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+        <!-- END FOOTER GRID -->
+
+
+       <!-- =================================================
+     FOOTER BOTTOM
+================================================== -->
+
+<div class="footer-bottom">
+
+    <span>
+        © 2026 Kids Health Services. All rights reserved.
+    </span>
+
+    <span>
+        Clinical Coordination & Student Support
+    </span>
+
+</div>
+
+</div>
+
+</footer>
+
+
+<!-- =================================================
+     FLOATING WHATSAPP BUTTON
+================================================== -->
+
+<a href="https://wa.me/27794744972?text=Hello%20Kids%20Health%20Services%2C%20I%20would%20like%20to%20enquire%20about%20your%20services."
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with Kids Health Services on WhatsApp">
+
+    <span class="whatsapp-icon">☏</span>
+
+    <span class="whatsapp-text">
+        Chat on WhatsApp
+    </span>
+
+</a>
+
+
+</body>
+</html>
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+function toggleMenu() {
+
+    const nav = document.getElementById("navLinks");
+
+    nav.classList.toggle("active");
+
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        document
+            .getElementById("navLinks")
+            .classList.remove("active");
+
+    });
+
+});
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
