@@ -428,27 +428,47 @@ select {
     overflow: hidden;
 
     background:
-        radial-gradient(
-            circle at 85% 20%,
-            rgba(22, 135, 232, .14),
-            transparent 35%
-        ),
-        radial-gradient(
-            circle at 10% 85%,
-            rgba(22, 135, 232, .08),
-            transparent 30%
-        ),
         linear-gradient(
-            135deg,
-            #f5f9fc,
-            #eaf4fb,
-            #dceefa
-        );
+            rgba(245, 249, 252, 0.75),
+            rgba(234, 244, 251, 0.75)
+        ),
+        url("IMG-20260812-WA0010.jpg");
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
 
     color: #243746;
 }
 
 
+/* =========================================================
+   HERO CONTENT
+========================================================= */
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================================================
+   SUBTLE LOGO WATERMARKS
+========================================================= */
+
+.about,
+.partnership {
+    background-image:
+        linear-gradient(
+            rgba(245, 249, 252, 0.94),
+            rgba(245, 249, 252, 0.94)
+        ),
+        url("IMG-20260812-WA0010.jpg");
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 420px;
+}
 /* =========================================================
    DECORATIVE CIRCLE
 ========================================================= */
@@ -2636,18 +2656,17 @@ a.whatsapp-float:hover {
 <!-- =====================================================
      HERO
 ===================================================== -->
-
 <section class="hero" id="home">
+
+    <img
+        src="IMG-20260812-WA0010.jpg"
+        alt="Kids Health Services"
+        class="hero-logo"
+    >
 
     <div class="container">
 
         <div class="hero-content">
-
-            <img
-                src="IMG-20260812-WA0010.jpg"
-                alt="Kids Health Services"
-                class="hero-logo"
-            >
 
             <div class="hero-label">
                 Supporting Children. Supporting Schools.
@@ -2691,7 +2710,6 @@ a.whatsapp-float:hover {
     </div>
 
 </section>
-
 
 
 <!-- =====================================================
@@ -3821,9 +3839,9 @@ a.whatsapp-float:hover {
 
                         <p class="director-contact">
                             ✉
-                            <a href="mailto:kidshealthservices1@gmail.com">
-                                kkomape28@gmail.com
-                            </a>
+                            <a href="mailto:kkomape28@gmail.com">
+    kkomape28@gmail.com
+</a>
                         </p>
 
                     </div>
